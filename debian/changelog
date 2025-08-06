@@ -1,3 +1,9 @@
+gnome-shell-extension-desktop-icons-ng (48.Policorp.0-5) stable; urgency=medium
+
+  * Add tradução pendentes
+
+ -- Lucas Salles <lucas.salles@policorp.com.br>  Wed, 06 Aug 2025 10:16:34 -0400
+
 gnome-shell-extension-desktop-icons-ng (48.Policorp.0-4) stable; urgency=medium
 
   * Removend control +f function
