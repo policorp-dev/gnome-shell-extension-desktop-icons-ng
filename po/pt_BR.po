@@ -11,55 +11,52 @@ msgstr ""
 "Project-Id-Version: desktop-icons master\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-12-11 23:01+0100\n"
-"PO-Revision-Date: 2019-04-29 17:35-0300\n"
-"Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
+"PO-Revision-Date: 2025-08-06 10:15-0400\n"
+"Last-Translator: Lucas Salles\n"
 "Language-Team: Brazilian Portuguese <gnome-pt_br-list@gnome.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1)\n"
-"X-Generator: Gtranslator 3.32.0\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.6\n"
 
-#: ../app/askRenamePopup.js:47
-#, fuzzy
+#: ../app/askRenamePopup.js:49 ../app/askRenamePopup.js:47
 msgid "Folder name"
 msgstr "Nome da nova pasta"
 
-#: ../app/askRenamePopup.js:47
-#, fuzzy
+#: ../app/askRenamePopup.js:49 ../app/askRenamePopup.js:47
 msgid "File name"
-msgstr "Renomear…"
+msgstr "Nome do arquivo"
 
 #: ../app/askRenamePopup.js:55 ../app/autoAr.js:305
 #: ../app/desktopManager.js:1000
 msgid "OK"
 msgstr "OK"
 
-#: ../app/askRenamePopup.js:55
-#, fuzzy
+#: ../app/askRenamePopup.js:57 ../app/askRenamePopup.js:55
 msgid "Rename"
-msgstr "Renomear…"
+msgstr "Renomear"
 
 #: ../app/autoAr.js:88
 msgid "AutoAr is not installed"
-msgstr ""
+msgstr "AutoAr não está instalado"
 
 #: ../app/autoAr.js:89
 msgid ""
 "To be able to work with compressed files, install file-roller and/or gir-1.2-"
 "gnomeAutoAr"
 msgstr ""
+"Para poder trabalhar com arquivos compactados, instale file-roller e/ou "
+"gir-1.2-gnomeAutoAr"
 
 #: ../app/autoAr.js:224
-#, fuzzy
 msgid "Extracting files"
 msgstr "Extrair aqui"
 
 #: ../app/autoAr.js:241
-#, fuzzy
 msgid "Compressing files"
-msgstr "Comprimir {0} arquivo"
+msgstr "Comprimir arquivo"
 
 #: ../app/autoAr.js:297 ../app/autoAr.js:636 ../app/desktopManager.js:1002
 #: ../app/fileItemMenu.js:461
@@ -68,87 +65,84 @@ msgstr "Cancelar"
 
 #: ../app/autoAr.js:318 ../app/autoAr.js:619
 msgid "Enter a password here"
-msgstr ""
+msgstr "Digite uma senha aqui"
 
 #: ../app/autoAr.js:359
 msgid "Removing partial file '${outputFile}'"
-msgstr ""
+msgstr "Removendo arquivo parcial '${outputFile}'"
 
 #: ../app/autoAr.js:378
 msgid "Creating destination folder"
-msgstr ""
+msgstr "Criando pasta de destino"
 
 #: ../app/autoAr.js:410
 msgid "Extracting files into '${outputPath}'"
-msgstr ""
+msgstr "Extraindo arquivos para '${outputPath}'"
 
 #: ../app/autoAr.js:442
-#, fuzzy
 msgid "Extraction completed"
-msgstr "Extrair aqui"
+msgstr "Extração concluída"
 
 #: ../app/autoAr.js:443
 msgid "Extracting '${fullPathFile}' has been completed."
-msgstr ""
+msgstr "A extração de '${fullPathFile}' foi concluída."
 
 #: ../app/autoAr.js:449
-#, fuzzy
 msgid "Extraction cancelled"
-msgstr "Extrair aqui"
+msgstr "Extração cancelada"
 
 #: ../app/autoAr.js:450
 msgid "Extracting '${fullPathFile}' has been cancelled by the user."
-msgstr ""
+msgstr "A extração de '${fullPathFile}' foi cancelada pelo usuário."
 
 #: ../app/autoAr.js:460
 msgid "Passphrase required for ${filename}"
-msgstr ""
+msgstr "Senha necessária para ${filename}"
 
 #: ../app/autoAr.js:463
 msgid "Error during extraction"
-msgstr ""
+msgstr "Erro durante a extração"
 
 #: ../app/autoAr.js:492
 msgid "Compressing files into '${outputFile}'"
-msgstr ""
+msgstr "Compactando arquivos em '${outputFile}'"
 
 #: ../app/autoAr.js:505
 msgid "Compression completed"
-msgstr ""
+msgstr "Compressão concluída"
 
 #: ../app/autoAr.js:506
 msgid "Compressing files into '${outputFile}' has been completed."
-msgstr ""
+msgstr "A compactação dos arquivos em '${outputFile}' foi concluída."
 
 #: ../app/autoAr.js:510 ../app/autoAr.js:517
 msgid "Cancelled compression"
-msgstr ""
+msgstr "Compressão cancelada"
 
 #: ../app/autoAr.js:511
 msgid "The output file '${outputFile}' already exists."
-msgstr ""
+msgstr "O arquivo de saída '${outputFile}' já existe."
 
 #: ../app/autoAr.js:518
 msgid "Compressing files into '${outputFile}' has been cancelled by the user."
 msgstr ""
+"A compactação de arquivos em '${outputFile}' foi cancelada pelo usuário."
 
 #: ../app/autoAr.js:521
 msgid "Error during compression"
-msgstr ""
+msgstr "Erro durante a compressão"
 
 #: ../app/autoAr.js:554
-#, fuzzy
 msgid "Create archive"
 msgstr "Criar"
 
 #: ../app/autoAr.js:579
-#, fuzzy
 msgid "Archive name"
-msgstr "Renomear…"
+msgstr "Nome do arquivo"
 
 #: ../app/autoAr.js:614
 msgid "Password"
-msgstr ""
+msgstr "Senha"
 
 #: ../app/autoAr.js:633
 msgid "Create"
@@ -156,34 +150,35 @@ msgstr "Criar"
 
 #: ../app/autoAr.js:712
 msgid "Compatible with all operating systems."
-msgstr ""
+msgstr "Compatível com todos os sistemas operacionais."
 
 #: ../app/autoAr.js:718
 msgid "Password protected .zip, must be installed on Windows and Mac."
-msgstr ""
+msgstr "Arquivo .zip protegido por senha, deve ser instalado em Windows e Mac."
 
 #: ../app/autoAr.js:724
 msgid "Smaller archives but Linux and Mac only."
-msgstr ""
+msgstr "Arquivos menores, mas somente para Linux e Mac."
 
 #: ../app/autoAr.js:730
 msgid "Smaller archives but must be installed on Windows and Mac."
-msgstr ""
+msgstr "Arquivos menores, mas devem ser instalados no Windows e no Mac."
 
 #: ../app/dbusUtils.js:69
 msgid "\"${programName}\" is needed for Desktop Icons"
-msgstr ""
+msgstr "\"${programName}\" é necessário para ícones da área de trabalho"
 
 #: ../app/dbusUtils.js:70
 msgid ""
-"For this functionality to work in Desktop Icons, you must install "
-"\"${programName}\" in your system."
+"For this functionality to work in Desktop Icons, you must install \"$"
+"{programName}\" in your system."
 msgstr ""
+"Para que essa funcionalidade funcione no Desktop Icons, você deve instalar o "
+"\"${programName}\" no seu sistema."
 
 #: ../app/desktopGrid.js:53
-#, fuzzy
 msgid "Desktop icons"
-msgstr "Configurações dos ícones no Desktop"
+msgstr "Ícones da área de trabalho"
 
 #: ../app/desktopIconsUtil.js:154
 msgid "Command not found"
@@ -201,11 +196,11 @@ msgstr ""
 
 #: ../app/desktopManager.js:962
 msgid "Clear Current Selection before New Search"
-msgstr ""
+msgstr "Limpar seleção atual antes de nova pesquisa"
 
 #: ../app/desktopManager.js:1004
 msgid "Find Files on Desktop"
-msgstr ""
+msgstr "Encontrar arquivos na área de trabalho"
 
 #: ../app/desktopManager.js:1070 ../app/desktopManager.js:1773
 msgid "New Folder"
@@ -228,7 +223,6 @@ msgid "Redo"
 msgstr "Refazer"
 
 #: ../app/desktopManager.js:1093
-#, fuzzy
 msgid "Select All"
 msgstr "Selecionar todos"
 
@@ -245,7 +239,6 @@ msgid "Change Background…"
 msgstr "Alterar plano de fundo…"
 
 #: ../app/desktopManager.js:1122
-#, fuzzy
 msgid "Desktop Icons Settings"
 msgstr "Configurações dos ícones no Desktop"
 
@@ -254,22 +247,20 @@ msgid "Display Settings"
 msgstr "Configurações de exibição"
 
 #: ../app/desktopManager.js:1786
-#, fuzzy
 msgid "Folder Creation Failed"
-msgstr "Nome da nova pasta"
+msgstr "Falha na criação da pasta"
 
 #: ../app/desktopManager.js:1787
-#, fuzzy
 msgid "Error while trying to create a Folder"
-msgstr "Erro ao excluir os arquivos"
+msgstr "Erro ao tentar criar uma pasta"
 
 #: ../app/desktopManager.js:1823
 msgid "Template Creation Failed"
-msgstr ""
+msgstr "Falha na criação do modelo"
 
 #: ../app/desktopManager.js:1824
 msgid "Error while trying to create a Document"
-msgstr ""
+msgstr "Erro ao tentar criar um documento"
 
 #: ../app/desktopManager.js:1832
 msgid "Arrange Icons"
@@ -285,7 +276,7 @@ msgstr "Manter Ordenado..."
 
 #: ../app/desktopManager.js:1849
 msgid "Keep Stacked by type..."
-msgstr ""
+msgstr "Manter empilhado por tipo..."
 
 #: ../app/desktopManager.js:1854
 msgid "Sort Home/Drives/Trash..."
@@ -315,13 +306,13 @@ msgstr "Ordenar por Tamanho"
 #. selected. Example: if a folder named "things" is selected, it will say "things Folder"
 #: ../app/fileItem.js:63
 msgid "${VisibleName} Folder"
-msgstr ""
+msgstr "Pasta ${VisibleName}"
 
 #. * TRANSLATORS: when using a screen reader, this is the text read when a normal file is
 #. selected. Example: if a file named "my_picture.jpg" is selected, it will say "my_picture.jpg File"
 #: ../app/fileItem.js:67
 msgid "${VisibleName} File"
-msgstr ""
+msgstr "Arquivo ${VisibleName}"
 
 #. TRANSLATORS: "Home" is the text that will be shown in the user's personal folder
 #: ../app/fileItem.js:71 ../app/fileItem.js:201
@@ -331,44 +322,40 @@ msgstr "Pasta pessoal"
 #. * TRANSLATORS: when using a screen reader, this is the text read when the trash folder is
 #. selected.
 #: ../app/fileItem.js:76
-#, fuzzy
 msgid "Trash"
-msgstr "Esvaziar lixeira"
+msgstr "Lixeira"
 
 #. * TRANSLATORS: when using a screen reader, this is the text read when an external drive is
 #. selected. Example: if a USB stick named "my_portable" is selected, it will say "my_portable Drive"
 #: ../app/fileItem.js:81
 msgid "${VisibleName} Drive"
-msgstr ""
+msgstr "Unidade ${VisibleName}"
 
 #. * TRANSLATORS: when using a screen reader, this is the text read when a stack is
 #. selected. Example: if a stack named "pictures" is selected, it will say "pictures Stack"
 #: ../app/fileItem.js:86
 msgid "${VisibleName} Stack"
-msgstr ""
+msgstr "Pilha ${VisibleName}"
 
 #: ../app/fileItem.js:293
-#, fuzzy
 msgid "Error while reading Desktop file"
-msgstr "Erro ao excluir os arquivos"
+msgstr "Erro ao ler arquivo da área de trabalho"
 
 #: ../app/fileItem.js:335
 msgid "Broken Link"
-msgstr ""
+msgstr "Link quebrado"
 
 #: ../app/fileItem.js:336
 msgid "Can not open this File because it is a Broken Symlink"
-msgstr ""
+msgstr "Não é possível abrir este arquivo porque é um Symlink quebrado"
 
 #: ../app/fileItem.js:368
-#, fuzzy
 msgid "Can't open the file"
-msgstr "Executar o arquivo"
+msgstr "Não é possível abrir o arquivo"
 
 #: ../app/fileItem.js:394
-#, fuzzy
 msgid "Broken Desktop File"
-msgstr "Mostrar a área de trabalho nos Arquivos"
+msgstr "Arquivo de área de trabalho quebrado"
 
 #: ../app/fileItem.js:395
 msgid ""
@@ -377,52 +364,71 @@ msgid ""
 "\n"
 "\t<b>Edit the file to set the correct executable Program.</b>"
 msgstr ""
+"Este arquivo .desktop contém erros ou aponta para um programa sem "
+"permissões. Ele não pode ser executado.\n"
+"\n"
+"<b>Edite o arquivo para definir o programa executável correto.</b>"
 
 #: ../app/fileItem.js:401
 msgid "Invalid Permissions on Desktop File"
-msgstr ""
+msgstr "Permissões inválidas no arquivo da área de trabalho"
 
 #: ../app/fileItem.js:402
 msgid ""
 "This .desktop File has incorrect Permissions. Right Click to edit "
 "Properties, then:\n"
 msgstr ""
+"Este arquivo .desktop possui permissões incorretas. Clique com o botão "
+"direito para editar as Propriedades e, em seguida:\n"
 
 #: ../app/fileItem.js:404
 msgid ""
 "\n"
 "<b>Set Permissions, in \"Others Access\", \"Read Only\" or \"None\"</b>"
 msgstr ""
+"\n"
+"<b>Defina permissões, em \"Acesso de outros\", \"Somente leitura\" ou "
+"\"Nenhum\"</b>"
 
 #: ../app/fileItem.js:407
 msgid ""
 "\n"
 "<b>Enable option, \"Allow Executing File as a Program\"</b>"
 msgstr ""
+"\n"
+"<b>Habilite a opção \"Permitir execução de arquivo como um programa\"</b>"
 
-#: ../app/fileItem.js:415
+#: ../app/fileItem.js:412
+msgid "Untrusted Desktop File"
+msgstr "Arquivo de área de trabalho não confiável"
+
+#: ../app/fileItem.js:413 ../app/fileItem.js:415
 msgid ""
 "This .desktop file is not trusted, it can not be launched. To enable "
 "launching, right-click, then:\n"
 "\n"
 "<b>Enable \"Allow Launching\"</b>"
 msgstr ""
+"Este arquivo .desktop não é confiável e não pode ser iniciado. Para "
+"habilitar a inicialização, clique com o botão direito e:\n"
+"\n"
+"<b>Habilite \"Permitir Iniciar\"</b>"
 
 #: ../app/fileItem.js:618
 msgid "Failed to set execution flag"
-msgstr ""
+msgstr "Falha ao definir o sinalizador de execução"
 
 #: ../app/fileItem.js:630 ../app/fileItem.js:637
 msgid "Could not apply discrete GPU environment"
-msgstr ""
+msgstr "Não foi possível aplicar o ambiente de GPU discreto"
 
 #: ../app/fileItem.js:666
 msgid "Could not find discrete GPU data"
-msgstr ""
+msgstr "Não foi possível encontrar dados discretos da GPU"
 
 #: ../app/fileItem.js:791
 msgid "Failed to set metadata::trusted flag"
-msgstr ""
+msgstr "Falha ao definir o metadata::trusted flag"
 
 #: ../app/fileItemMenu.js:135
 msgid "Open All..."
@@ -434,20 +440,19 @@ msgstr "Abrir"
 
 #: ../app/fileItemMenu.js:151
 msgid "Stack This Type"
-msgstr ""
+msgstr "Empilhe este tipo"
 
 #: ../app/fileItemMenu.js:151
 msgid "Unstack This Type"
-msgstr ""
+msgstr "Unstack This Type"
 
 #: ../app/fileItemMenu.js:164
 msgid "Scripts"
 msgstr "Scripts"
 
 #: ../app/fileItemMenu.js:169
-#, fuzzy
 msgid "Open All With Other Application..."
-msgstr "Abrir com outro aplicativo"
+msgstr "Abrir tudo com outro aplicativo..."
 
 #: ../app/fileItemMenu.js:169
 msgid "Open With Other Application"
@@ -459,7 +464,7 @@ msgstr "Abrir usando placa de vídeo dedicada"
 
 #: ../app/fileItemMenu.js:186
 msgid "Run as a program"
-msgstr ""
+msgstr "Run as a program"
 
 #: ../app/fileItemMenu.js:194
 msgid "Cut"
@@ -482,7 +487,6 @@ msgid "Delete permanently"
 msgstr "Excluir permanentemente"
 
 #: ../app/fileItemMenu.js:237
-#, fuzzy
 msgid "Don't Allow Launching"
 msgstr "Não permitir iniciar"
 
@@ -515,7 +519,6 @@ msgid "Send to..."
 msgstr "Enviar para..."
 
 #: ../app/fileItemMenu.js:316
-#, fuzzy
 msgid "Compress {0} folder"
 msgid_plural "Compress {0} folders"
 msgstr[0] "Comprimir {0} arquivo"
@@ -534,7 +537,6 @@ msgstr[0] "Nova pasta com {0} item"
 msgstr[1] "Nova pasta com {0} itens"
 
 #: ../app/fileItemMenu.js:342
-#, fuzzy
 msgid "Common Properties"
 msgstr "Propriedades"
 
@@ -543,7 +545,6 @@ msgid "Properties"
 msgstr "Propriedades"
 
 #: ../app/fileItemMenu.js:349
-#, fuzzy
 msgid "Show All in Files"
 msgstr "Mostrar todos no gestor de arquivos"
 
@@ -552,22 +553,20 @@ msgid "Show in Files"
 msgstr "Mostrar no gestor de arquivos"
 
 #: ../app/fileItemMenu.js:436
-#, fuzzy
 msgid "No Extraction Folder"
 msgstr "Extrair aqui"
 
 #: ../app/fileItemMenu.js:437
 msgid "Unable to extract File, extraction Folder Does not Exist"
-msgstr ""
+msgstr "Não é possível extrair o arquivo, a pasta de extração não existe"
 
 #: ../app/fileItemMenu.js:457
 msgid "Select Extract Destination"
 msgstr "Selecionar destino da extração"
 
 #: ../app/fileItemMenu.js:462
-#, fuzzy
 msgid "Select"
-msgstr "Selecionar todos"
+msgstr "Selecione"
 
 #: ../app/fileItemMenu.js:503
 msgid "Can not email a Directory"
@@ -576,11 +575,11 @@ msgstr "Não é possível enviar um diretório por email"
 #: ../app/fileItemMenu.js:504
 msgid "Selection includes a Directory, compress the directory to a file first."
 msgstr ""
-"Seleção inclui um diretório, comprima o diretório em um arquivo primeiro"
+"Seleção inclui um diretório, comprima o diretório em um arquivo primeiro."
 
 #: ../app/notifyX11UnderWayland.js:37
 msgid "Desktop Icons NG is running under X11Wayland"
-msgstr ""
+msgstr "O Desktop Icons NG está sendo executado no X11Wayland"
 
 #: ../app/notifyX11UnderWayland.js:38
 msgid ""
@@ -588,6 +587,9 @@ msgid ""
 "works, but it's suboptimal. You should check your system configuration to "
 "fix this."
 msgstr ""
+"Parece que seu sistema está configurado para forçar o GTK a usar o X11. Isso "
+"funciona, mas não é o ideal. Verifique a configuração do sistema para "
+"corrigir isso."
 
 #: ../app/notifyX11UnderWayland.js:39 ../app/showErrorPopup.js:39
 msgid "Close"
@@ -595,7 +597,7 @@ msgstr "Fechar"
 
 #: ../app/notifyX11UnderWayland.js:47
 msgid "Don't show this message anymore."
-msgstr ""
+msgstr "Não mostrar mais esta mensagem."
 
 #: ../app/preferences.js:91
 msgid "Settings"
@@ -631,18 +633,15 @@ msgstr "Mostrar o ícone da lixeira na área de trabalho"
 
 #: ../app/prefswindow.js:67
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:9
-#, fuzzy
 msgid "Show external drives in the desktop"
 msgstr "Mostrar dispositivos externos na área de trabalho"
 
 #: ../app/prefswindow.js:68
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:11
-#, fuzzy
 msgid "Show network drives in the desktop"
-msgstr "Mostrar dispositivos da rede na área de trabalho."
+msgstr "Mostrar dispositivos da rede na área de trabalho"
 
 #: ../app/prefswindow.js:71
-#, fuzzy
 msgid "New icons alignment"
 msgstr "Posição dos ícones novos"
 
@@ -674,15 +673,15 @@ msgstr "Destacar o local onde o ícone será alocado ao arrastar e soltar"
 #: ../app/prefswindow.js:80
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:27
 msgid "Use Nemo to open folders"
-msgstr ""
+msgstr "Use o Nemo para abrir pastas"
 
 #: ../app/prefswindow.js:82
 msgid "Add an emblem to soft links"
-msgstr ""
+msgstr "Adicionar um emblema aos links suaves"
 
 #: ../app/prefswindow.js:84
 msgid "Use dark text in icon labels"
-msgstr ""
+msgstr "Nomes do ícones na cor preta"
 
 #: ../app/prefswindow.js:91
 msgid "Settings shared with Nautilus"
@@ -701,7 +700,6 @@ msgid "Double click"
 msgstr "Clique duplo"
 
 #: ../app/prefswindow.js:114
-#, fuzzy
 msgid "Show hidden files"
 msgstr "Mostrar arquivos ocultos"
 
@@ -766,22 +764,20 @@ msgid "Show the trash icon in the desktop."
 msgstr "Mostra o ícone da lixeira na área de trabalho."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:7
-#, fuzzy
 msgid "New icons start corner"
-msgstr "Tamanho do ícone"
+msgstr "Novos ícones iniciam o canto"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:8
 msgid "Set the corner from where the icons will start to be placed."
-msgstr "Escolha o canto da tela onde os ícones ficarão inicialmente"
+msgstr "Escolha o canto da tela onde os ícones ficarão inicialmente."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:10
 msgid "Show the disk drives connected to the computer."
 msgstr "Mostrar as unidades de discos conectadas ao computador."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:12
-#, fuzzy
 msgid "Show mounted network volumes in the desktop."
-msgstr "Mostra a pasta pessoal na área de trabalho."
+msgstr "Mostrar volumes de rede montados na área de trabalho."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:14
 msgid ""
@@ -834,55 +830,57 @@ msgid "Icons Arranged by this property"
 msgstr "Ícones ordenados por esta propriedade"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:23
-#, fuzzy
 msgid "Keep Icons Stacked"
 msgstr "Manter Ícones Ordenados"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:24
-#, fuzzy
 msgid "Always keep Icons Stacked, Similar types are grouped"
 msgstr ""
-"Sempre mantenha ícone ordenados de acordo com a última forma de organizar"
+"Mantenha sempre os ícones empilhados, os tipos semelhantes são agrupados"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:25
 msgid "Type of Files to not Stack"
-msgstr ""
+msgstr "Tipo de arquivos que não devem ser empilhados"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:26
 msgid "An Array of strings types, Don't Stack these types of files"
-msgstr ""
+msgstr "Uma matriz de tipos de strings, não empilhe esses tipos de arquivos"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:28
 msgid "Use Nemo instead of Nautilus to open folders."
-msgstr ""
+msgstr "Use o Nemo em vez do Nautilus para abrir pastas."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:29
 msgid "Add an emblem to links"
-msgstr ""
+msgstr "Adicionar um emblema aos links"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:30
 msgid "Add an emblem to allow to identify soft links."
-msgstr ""
+msgstr "Adicione um emblema para permitir a identificação de links suaves."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:31
 msgid "Use black for label text"
-msgstr ""
+msgstr "Use preto para o texto do rótulo"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:32
 msgid ""
 "Paint the label text in black instead of white. Useful when using light "
 "backgrounds."
 msgstr ""
+"Pinte o texto do rótulo de preto em vez de branco. Útil ao usar fundos "
+"claros."
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:33
 msgid "Show a popup if running on X11Wayland"
-msgstr ""
+msgstr "Mostrar um pop-up se estiver em execução no X11Wayland"
 
 #: ../schemas/org.gnome.shell.extensions.ding.gschema.xml.h:34
 msgid ""
 "Whether DING should show a popup if it is running on X11Wayland, or the user "
 "decided to not show it anymore."
 msgstr ""
+"Se o DING deve mostrar um pop-up se estiver em execução no X11Wayland ou se "
+"o usuário decidiu não mostrá-lo mais."
 
 #, fuzzy
 #~ msgid ""
